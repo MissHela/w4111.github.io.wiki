@@ -6,6 +6,7 @@
 !pip install pyspark
 ```
 * Import Spark modules
+
 Spark Session is the entry point of Spark, so we initialize SparkSession to use Spark.
 ```
 from pyspark.sql import SparkSession
