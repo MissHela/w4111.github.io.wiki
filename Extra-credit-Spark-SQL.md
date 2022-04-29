@@ -112,7 +112,7 @@ df.groupby('sex').count().show()
 ```
 <img width="145" alt="image" src="https://user-images.githubusercontent.com/93847013/165975552-f4d0dd3e-1d02-4be2-9b89-c9e582b0829d.png">
 
-#### 5. Import or Export Data
+#### 5. Import Data
 * Import csv file
 ```
 spark.read.csv('file_name.csv', header=True)
@@ -133,6 +133,7 @@ sqlDF = spark.sql("SELECT name,classes FROM 2022Spring")
 sqlDF.show()
 ```
 <img width="233" alt="image" src="https://user-images.githubusercontent.com/93847013/165980297-f7908751-a7ec-41da-83c1-37a8368f0a55.png">
+
 ```
 sqlDF = spark.sql("SELECT name,classes FROM 2022Spring WHERE id=1")
 sqlDF.show()
